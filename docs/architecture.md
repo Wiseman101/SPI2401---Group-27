@@ -51,4 +51,4 @@ flowchart TB
 - **Concurrency Synchronization:** Helps manage simultaneous requests.
 - **Subscription Registry:** Stores student notification subscriptions.
 - **Notification Dispatcher:** Delivers notifications asynchronously.
-- **Notification Receiver:** Receives and displays notifications to students.
+- **Notification Receiver:** Callback handler within the Student Notification Client that receives and displays notifications sent by the Notification Dispatcher.
